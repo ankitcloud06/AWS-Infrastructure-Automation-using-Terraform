@@ -64,7 +64,7 @@ Aws-Infrastructure-Automation-using-Terraform/
 
 ### Step 1: Clone Repository
 
-git clone https://github.com/paladugubharath/Aws-Infrastructure-Automation-using-Terraform.git
+git clone https://github.com/ankitcloud06/AWS-Infrastructure-Automation-using-Terraform
 
 cd Aws-Intrastrucure-Automation-using-Terraform
 
@@ -86,9 +86,7 @@ terraform destroy
 
 🙌 Author
 
-Bharath Paladugu
-Gmail: paladugubharath0408@gmail.com
+ankit goutam
 
-Github: https://github.com/paladugubharath/Aws-Infrastructure-Automation-using-Terraform.git
+Github: https://github.com/ankitcloud06/AWS-Infrastructure-Automation-using-Terraform
 
-linkedIn: https://www.linkedin.com/posts/paladugubharath_devops-terraform-aws-activity-7444533947839131648-Eyfq?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEnm0GIBZi1mOsRh7v278PQWRW-IZuZIImw
